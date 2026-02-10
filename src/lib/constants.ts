@@ -1,0 +1,47 @@
+export const COUNTRIES = [
+  { code: "US", name: "United States", currency: "USD", locale: "en" },
+  { code: "IN", name: "India", currency: "INR", locale: "hi" },
+  { code: "GB", name: "United Kingdom", currency: "GBP", locale: "en" },
+  { code: "CA", name: "Canada", currency: "CAD", locale: "en" },
+  { code: "AU", name: "Australia", currency: "AUD", locale: "en" },
+  { code: "DE", name: "Germany", currency: "EUR", locale: "de" },
+  { code: "FR", name: "France", currency: "EUR", locale: "fr" },
+  { code: "ES", name: "Spain", currency: "EUR", locale: "es" },
+  { code: "IT", name: "Italy", currency: "EUR", locale: "it" },
+  { code: "NL", name: "Netherlands", currency: "EUR", locale: "nl" },
+  { code: "BR", name: "Brazil", currency: "BRL", locale: "pt" },
+  { code: "MX", name: "Mexico", currency: "MXN", locale: "es" },
+  { code: "JP", name: "Japan", currency: "JPY", locale: "ja" },
+  { code: "KR", name: "South Korea", currency: "KRW", locale: "ko" },
+  { code: "CN", name: "China", currency: "CNY", locale: "zh" },
+  { code: "SG", name: "Singapore", currency: "SGD", locale: "en" },
+  { code: "AE", name: "United Arab Emirates", currency: "AED", locale: "ar" },
+  { code: "SA", name: "Saudi Arabia", currency: "SAR", locale: "ar" },
+  { code: "ZA", name: "South Africa", currency: "ZAR", locale: "en" },
+  { code: "RU", name: "Russia", currency: "RUB", locale: "ru" },
+  { code: "PL", name: "Poland", currency: "PLN", locale: "pl" },
+  { code: "SE", name: "Sweden", currency: "SEK", locale: "sv" },
+  { code: "NO", name: "Norway", currency: "NOK", locale: "no" },
+  { code: "CH", name: "Switzerland", currency: "CHF", locale: "de" },
+  { code: "AT", name: "Austria", currency: "EUR", locale: "de" },
+  { code: "BE", name: "Belgium", currency: "EUR", locale: "nl" },
+  { code: "PT", name: "Portugal", currency: "EUR", locale: "pt" },
+  { code: "IE", name: "Ireland", currency: "EUR", locale: "en" },
+  { code: "NZ", name: "New Zealand", currency: "NZD", locale: "en" },
+  { code: "ID", name: "Indonesia", currency: "IDR", locale: "id" },
+] as const;
+
+export const CATEGORIES = [
+  "Streaming",
+  "Music",
+  "Gaming",
+  "Cloud Storage",
+  "Software",
+  "News",
+  "Fitness",
+  "Education",
+  "Other",
+] as const;
+
+export const VIBE_TONES = ["funny", "cringe", "romantic"] as const;
+export type VibeTone = (typeof VIBE_TONES)[number];

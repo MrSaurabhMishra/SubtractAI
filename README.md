@@ -1,4 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Subtract — Subscription Manager
+
+A high-fidelity SaaS for managing digital subscriptions (Next.js App Router, Tailwind, Shadcn-style UI, Framer Motion, Supabase).
+
+## Features
+
+- **Dashboard** — Zero-data onboarding, subscription table, monthly spending, savings
+- **Analytics** — Cost-per-hour/day, usage trends, Healthy vs Wasting indicators, renewal progress, waste alert (red glow 7+ days unused)
+- **Subscriptions** — Add/Edit modals, service logos (auto-fetch or initial letter), shared members, status (Active/Paused)
+- **Daily Vibe Check** — Post-login overlay with sequential usage questions (funny/cringe/romantic), auto-updates “Last used” to today
+- **Settings** — 30 countries locale (default Hindi/INR for India), notification toggles (email/push), profile edit and avatar upload
+- **Data Export** — CSV and PDF
+- **Shared Accounts** — Family/Team tab
+- **Theme** — Light (Slate-50) / Dark (deep charcoal), 12px corners, Emerald for savings
+
+## Supabase Setup
+
+1. Create a project at [supabase.com](https://supabase.com).
+2. Copy `.env.local.example` to `.env.local` and set:
+   - `NEXT_PUBLIC_SUPABASE_URL`
+   - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+3. Run the migration in the Supabase SQL editor: copy contents of `supabase/migrations/20250208000000_initial.sql` and run it.
+4. (Optional) Create a storage bucket named `avatars` with public read access if you want profile picture uploads.
 
 ## Getting Started
 
